@@ -19,7 +19,7 @@ class ConditionTokenizer:
     """
     def __init__(self,
                  args,
-                 pretrained_model_name='./bart-models/bart-base',
+                 pretrained_model_name='../bart_models/bart-base',
                  cls_token="<<cls>>",
                  mlm_token="<<mlm>>",
                  mrm_token="<<mrm>>",

@@ -1,0 +1,45 @@
+2025-09-27 07:51:19,847 INFO ============ Initialed with 1 GPU(s) =============
+2025-09-27 07:51:19,847 INFO dataset: [['twitter15', 'src/data/jsons/few_shot/twitter_2015/twitter15_100_info.json']]
+2025-09-27 07:51:19,848 INFO checkpoint_dir: ./
+2025-09-27 07:51:19,849 INFO bart_model: ./bart-models/bart-base
+2025-09-27 07:51:19,849 INFO log_dir: log_for_generated_prompt/15_100_sc
+2025-09-27 07:51:19,849 INFO model_config: ./config/pretrain_base.json
+2025-09-27 07:51:19,849 INFO checkpoint: None
+2025-09-27 07:51:19,849 INFO lr_decay_every: 4
+2025-09-27 07:51:19,850 INFO lr_decay_ratio: 0.8
+2025-09-27 07:51:19,850 INFO epochs: 100
+2025-09-27 07:51:19,850 INFO eval_every: 1
+2025-09-27 07:51:19,850 INFO lr: 8e-05
+2025-09-27 07:51:19,850 INFO num_beams: 4
+2025-09-27 07:51:19,851 INFO continue_training: False
+2025-09-27 07:51:19,851 INFO warmup: 0.1
+2025-09-27 07:51:19,851 INFO dropout: None
+2025-09-27 07:51:19,851 INFO classif_dropout: None
+2025-09-27 07:51:19,851 INFO attention_dropout: None
+2025-09-27 07:51:19,851 INFO activation_dropout: None
+2025-09-27 07:51:19,852 INFO grad_clip: 5.0
+2025-09-27 07:51:19,852 INFO gpu_num: 1
+2025-09-27 07:51:19,852 INFO cpu: False
+2025-09-27 07:51:19,852 INFO amp: False
+2025-09-27 07:51:19,853 INFO master_port: 12355
+2025-09-27 07:51:19,853 INFO batch_size: 4
+2025-09-27 07:51:19,853 INFO seed: 100
+2025-09-27 07:51:19,853 INFO num_workers: 8
+2025-09-27 07:51:19,853 INFO max_len: 10
+2025-09-27 07:51:19,853 INFO max_len_a: 0.6
+2025-09-27 07:51:19,853 INFO ANP_loss_type: KL
+2025-09-27 07:51:19,853 INFO bart_init: 1
+2025-09-27 07:51:19,853 INFO sample_num: 500
+2025-09-27 07:51:19,853 INFO is_sample: 0
+2025-09-27 07:51:19,854 INFO start_idx: 0
+2025-09-27 07:51:19,854 INFO check_info: 
+2025-09-27 07:51:19,854 INFO is_check: 0
+2025-09-27 07:51:19,854 INFO task: twitter_sc
+2025-09-27 07:51:19,854 INFO num_image_tokens: 4
+2025-09-27 07:51:19,854 INFO has_prompt: True
+2025-09-27 07:51:19,855 INFO use_generated_prompt: True
+2025-09-27 07:51:19,855 INFO use_different_senti_prompt: True
+2025-09-27 07:51:19,855 INFO use_different_aspect_prompt: False
+2025-09-27 07:51:19,855 INFO text_only: False
+2025-09-27 07:51:19,855 INFO use_caption: True
+2025-09-27 07:51:19,855 INFO Loading model...

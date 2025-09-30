@@ -56,6 +56,7 @@ class MultiModalBartModel_AESC(PretrainedBartModel):
                         raise RuntimeError(f"{token} wrong split")
                     else:
                         index = index[0]
+                        
                     assert index >= num_tokens, (index, num_tokens, token)
                     indexes = _tokenizer.convert_tokens_to_ids(
                         _tokenizer.tokenize(token[2:-2]))
@@ -63,6 +64,7 @@ class MultiModalBartModel_AESC(PretrainedBartModel):
                     for i in indexes[1:]:
                         embed += model.decoder.embed_tokens.weight.data[i]
                     embed /= len(indexes)
+                    
                     model.decoder.embed_tokens.weight.data[index] = embed
         else:
             raise RuntimeError("error init!!!!!!!")

@@ -1,0 +1,52 @@
+2025-09-26 23:03:05,861 INFO ============ Initialed with 1 GPU(s) =============
+2025-09-26 23:03:05,861 INFO dataset: [['twitter15', './src/data/jsons/few_shot_for_prompt/twitter_2015/twitter15_100_info.json']]
+2025-09-26 23:03:05,861 INFO checkpoint_dir: ./
+2025-09-26 23:03:05,861 INFO bart_model: ./bart-models/bart-base
+2025-09-26 23:03:05,861 INFO log_dir: log_for_generated_aspect_prompt_multitasks/15_100_ae
+2025-09-26 23:03:05,861 INFO model_config: ./config/pretrain_base.json
+2025-09-26 23:03:05,861 INFO text_only: False
+2025-09-26 23:03:05,861 INFO checkpoint: None
+2025-09-26 23:03:05,861 INFO lr_decay_every: 4
+2025-09-26 23:03:05,861 INFO lr_decay_ratio: 0.8
+2025-09-26 23:03:05,861 INFO epochs: 100
+2025-09-26 23:03:05,861 INFO eval_every: 1
+2025-09-26 23:03:05,861 INFO lr: 6.5e-05
+2025-09-26 23:03:05,861 INFO num_beams: 4
+2025-09-26 23:03:05,861 INFO continue_training: False
+2025-09-26 23:03:05,861 INFO warmup: 0.1
+2025-09-26 23:03:05,861 INFO dropout: None
+2025-09-26 23:03:05,861 INFO classif_dropout: None
+2025-09-26 23:03:05,861 INFO attention_dropout: None
+2025-09-26 23:03:05,861 INFO activation_dropout: None
+2025-09-26 23:03:05,861 INFO grad_clip: 5.0
+2025-09-26 23:03:05,861 INFO gpu_num: 1
+2025-09-26 23:03:05,861 INFO cpu: False
+2025-09-26 23:03:05,861 INFO amp: False
+2025-09-26 23:03:05,861 INFO master_port: 12355
+2025-09-26 23:03:05,861 INFO batch_size: 4
+2025-09-26 23:03:05,861 INFO seed: 100
+2025-09-26 23:03:05,861 INFO num_workers: 0
+2025-09-26 23:03:05,861 INFO max_len: 10
+2025-09-26 23:03:05,861 INFO max_len_a: 0.6
+2025-09-26 23:03:05,861 INFO ANP_loss_type: KL
+2025-09-26 23:03:05,861 INFO bart_init: 1
+2025-09-26 23:03:05,861 INFO sample_num: 500
+2025-09-26 23:03:05,861 INFO is_sample: 0
+2025-09-26 23:03:05,861 INFO start_idx: 0
+2025-09-26 23:03:05,861 INFO check_info: 
+2025-09-26 23:03:05,861 INFO is_check: 0
+2025-09-26 23:03:05,861 INFO task: twitter_ae
+2025-09-26 23:03:05,861 INFO has_prompt: True
+2025-09-26 23:03:05,861 INFO use_generated_prompt: True
+2025-09-26 23:03:05,861 INFO use_different_senti_prompt: False
+2025-09-26 23:03:05,861 INFO use_different_aspect_prompt: True
+2025-09-26 23:03:05,861 INFO num_image_tokens: 4
+2025-09-26 23:03:05,861 INFO use_multitasks: True
+2025-09-26 23:03:05,861 INFO loss_lambda: 0.1
+2025-09-26 23:03:05,861 INFO use_caption: False
+2025-09-26 23:03:05,861 INFO Loading model...
+2025-09-26 23:03:07,376 INFO Loading data...
+2025-09-26 23:03:07,384 INFO ==================== Epoch 1 =====================
+2025-09-26 23:05:11,664 INFO DEV  ae_p:21.61 ae_r:18.86 ae_f:20.14, dev_aspects_num_acc: 0.4203
+2025-09-26 23:05:11,664 INFO TEST  ae_p:16.4 ae_r:15.04 ae_f:15.69, test_aspects_num_acc: 0.4792
+2025-09-26 23:05:11,664 INFO ==================== Epoch 2 =====================

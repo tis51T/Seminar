@@ -356,7 +356,7 @@ class BartEncoder(nn.Module):
         self.layers = nn.ModuleList(
             [EncoderLayer(config) for _ in range(config.encoder_layers)])
         self.layernorm_embedding = LayerNorm(
-            embed_dim) if config.normalize_embedding else nn.Identity()
+            embed_dim) if config.scale_embedding else nn.Identity()
         # mbart has one extra layer_norm
         self.layer_norm = LayerNorm(
             config.d_model) if config.add_final_layer_norm else None
@@ -559,7 +559,7 @@ class BartDecoder(nn.Module):
             DecoderLayer(config) for _ in range(config.decoder_layers)
         ])  # type: List[DecoderLayer]
         self.layernorm_embedding = LayerNorm(
-            config.d_model) if config.normalize_embedding else nn.Identity()
+            config.d_model) if config.scale_embedding else nn.Identity()
         self.layer_norm = LayerNorm(
             config.d_model) if config.add_final_layer_norm else None
         self.config = config

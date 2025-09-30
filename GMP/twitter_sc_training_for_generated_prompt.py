@@ -178,7 +178,6 @@ def main(rank, args):
                                   use_caption=args.use_caption)
 
     train_dataset = Twitter_Dataset(args.dataset[0][1], split='train')
-
     dev_dataset = Twitter_Dataset(args.dataset[0][1], split='dev')
     test_dataset = Twitter_Dataset(args.dataset[0][1], split='test')
 
@@ -322,7 +321,7 @@ def parse_args():
                         type=str,
                         help='where to save the checkpoint')
     parser.add_argument('--bart_model',
-                        default='./bart-models/bart-base',
+                        default='../bart_models/bart-base',
                         type=str,
                         help='bart pretrain model')
     # path

@@ -1,0 +1,86 @@
+2025-09-26 23:29:19,419 INFO ============ Initialed with 1 GPU(s) =============
+2025-09-26 23:29:19,419 INFO dataset: [['twitter15', './src/data/jsons/few_shot_for_prompt/twitter_2015/twitter15_100_info.json']]
+2025-09-26 23:29:19,419 INFO checkpoint_dir: ./
+2025-09-26 23:29:19,419 INFO bart_model: ./bart-models/bart-base
+2025-09-26 23:29:19,434 INFO log_dir: log_for_generated_aspect_prompt_multitasks/15_100_ae
+2025-09-26 23:29:19,434 INFO model_config: ./config/pretrain_base.json
+2025-09-26 23:29:19,434 INFO text_only: False
+2025-09-26 23:29:19,434 INFO checkpoint: None
+2025-09-26 23:29:19,434 INFO lr_decay_every: 4
+2025-09-26 23:29:19,434 INFO lr_decay_ratio: 0.8
+2025-09-26 23:29:19,434 INFO epochs: 10
+2025-09-26 23:29:19,434 INFO eval_every: 1
+2025-09-26 23:29:19,434 INFO lr: 6.5e-05
+2025-09-26 23:29:19,434 INFO num_beams: 4
+2025-09-26 23:29:19,434 INFO continue_training: False
+2025-09-26 23:29:19,434 INFO warmup: 0.1
+2025-09-26 23:29:19,434 INFO dropout: None
+2025-09-26 23:29:19,434 INFO classif_dropout: None
+2025-09-26 23:29:19,434 INFO attention_dropout: None
+2025-09-26 23:29:19,434 INFO activation_dropout: None
+2025-09-26 23:29:19,434 INFO grad_clip: 5.0
+2025-09-26 23:29:19,434 INFO gpu_num: 1
+2025-09-26 23:29:19,434 INFO cpu: False
+2025-09-26 23:29:19,434 INFO amp: False
+2025-09-26 23:29:19,434 INFO master_port: 12355
+2025-09-26 23:29:19,434 INFO batch_size: 4
+2025-09-26 23:29:19,434 INFO seed: 100
+2025-09-26 23:29:19,434 INFO num_workers: 0
+2025-09-26 23:29:19,434 INFO max_len: 10
+2025-09-26 23:29:19,434 INFO max_len_a: 0.6
+2025-09-26 23:29:19,434 INFO ANP_loss_type: KL
+2025-09-26 23:29:19,434 INFO bart_init: 1
+2025-09-26 23:29:19,434 INFO sample_num: 500
+2025-09-26 23:29:19,434 INFO is_sample: 0
+2025-09-26 23:29:19,434 INFO start_idx: 0
+2025-09-26 23:29:19,440 INFO check_info: 
+2025-09-26 23:29:19,440 INFO is_check: 0
+2025-09-26 23:29:19,440 INFO task: twitter_ae
+2025-09-26 23:29:19,440 INFO has_prompt: True
+2025-09-26 23:29:19,440 INFO use_generated_prompt: True
+2025-09-26 23:29:19,440 INFO use_different_senti_prompt: False
+2025-09-26 23:29:19,440 INFO use_different_aspect_prompt: True
+2025-09-26 23:29:19,440 INFO num_image_tokens: 4
+2025-09-26 23:29:19,440 INFO use_multitasks: True
+2025-09-26 23:29:19,441 INFO loss_lambda: 0.1
+2025-09-26 23:29:19,441 INFO use_caption: False
+2025-09-26 23:29:19,441 INFO Loading model...
+2025-09-26 23:29:20,925 INFO Loading data...
+2025-09-26 23:29:20,940 INFO ==================== Epoch 1 =====================
+2025-09-26 23:30:25,606 INFO DEV  ae_p:80.0 ae_r:10.53 ae_f:18.6, dev_aspects_num_acc: 0.5290
+2025-09-26 23:30:25,606 INFO TEST  ae_p:77.48 ae_r:11.28 ae_f:19.7, test_aspects_num_acc: 0.6172
+2025-09-26 23:30:25,606 INFO ==================== Epoch 2 =====================
+2025-09-26 23:31:42,971 INFO DEV  ae_p:70.95 ae_r:46.05 ae_f:55.85, dev_aspects_num_acc: 0.5217
+2025-09-26 23:31:42,971 INFO TEST  ae_p:70.78 ae_r:46.96 ae_f:56.46, test_aspects_num_acc: 0.6202
+2025-09-26 23:31:42,971 INFO ==================== Epoch 3 =====================
+2025-09-26 23:33:10,388 INFO DEV  ae_p:74.82 ae_r:45.61 ae_f:56.68, dev_aspects_num_acc: 0.5290
+2025-09-26 23:33:10,393 INFO TEST  ae_p:70.52 ae_r:47.06 ae_f:56.45, test_aspects_num_acc: 0.6172
+2025-09-26 23:33:10,393 INFO ==================== Epoch 4 =====================
+2025-09-26 23:34:26,672 INFO DEV  ae_p:68.79 ae_r:42.54 ae_f:52.57, dev_aspects_num_acc: 0.5217
+2025-09-26 23:34:26,672 INFO TEST  ae_p:66.67 ae_r:44.17 ae_f:53.13, test_aspects_num_acc: 0.6187
+2025-09-26 23:34:26,672 INFO ==================== Epoch 5 =====================
+2025-09-26 23:35:40,730 INFO DEV  ae_p:77.08 ae_r:48.68 ae_f:59.68, dev_aspects_num_acc: 0.5290
+2025-09-26 23:35:40,738 INFO TEST  ae_p:74.71 ae_r:50.14 ae_f:60.01, test_aspects_num_acc: 0.6187
+2025-09-26 23:35:40,738 INFO ==================== Epoch 6 =====================
+2025-09-26 23:36:53,347 INFO DEV  ae_p:76.16 ae_r:50.44 ae_f:60.69, dev_aspects_num_acc: 0.5290
+2025-09-26 23:36:53,347 INFO TEST  ae_p:72.87 ae_r:53.62 ae_f:61.78, test_aspects_num_acc: 0.6187
+2025-09-26 23:36:53,347 INFO ==================== Epoch 7 =====================
+2025-09-26 23:38:07,411 INFO DEV  ae_p:75.16 ae_r:51.75 ae_f:61.3, dev_aspects_num_acc: 0.5362
+2025-09-26 23:38:07,411 INFO TEST  ae_p:72.88 ae_r:55.45 ae_f:62.98, test_aspects_num_acc: 0.6157
+2025-09-26 23:38:07,411 INFO ==================== Epoch 8 =====================
+2025-09-26 23:39:21,279 INFO DEV  ae_p:79.39 ae_r:57.46 ae_f:66.67, dev_aspects_num_acc: 0.5290
+2025-09-26 23:39:21,279 INFO TEST  ae_p:72.76 ae_r:57.18 ae_f:64.04, test_aspects_num_acc: 0.6187
+2025-09-26 23:39:21,279 INFO ==================== Epoch 9 =====================
+2025-09-26 23:40:35,174 INFO DEV  ae_p:78.4 ae_r:55.7 ae_f:65.13, dev_aspects_num_acc: 0.5435
+2025-09-26 23:40:35,187 INFO TEST  ae_p:72.82 ae_r:57.86 ae_f:64.48, test_aspects_num_acc: 0.6157
+2025-09-26 23:40:35,187 INFO ==================== Epoch 10 ====================
+2025-09-26 23:41:49,343 INFO DEV  ae_p:78.26 ae_r:55.26 ae_f:64.78, dev_aspects_num_acc: 0.5362
+2025-09-26 23:41:49,343 INFO TEST  ae_p:73.46 ae_r:56.32 ae_f:63.76, test_aspects_num_acc: 0.6187
+2025-09-26 23:41:49,343 INFO ====== Training complete in: 0:12:28.403307 ======
+2025-09-26 23:41:49,343 INFO ---------------------------
+2025-09-26 23:41:49,343 INFO BEST DEV:-----
+2025-09-26 23:41:49,343 INFO BEST DEV  ae_p:79.39 ae_r:57.46 ae_f:66.67
+2025-09-26 23:41:49,343 INFO BEST DEV TEST:-----
+2025-09-26 23:41:49,343 INFO BEST DEV--TEST  ae_p:72.76 ae_r:57.18 ae_f:64.04
+2025-09-26 23:41:49,348 INFO BEST TEST:-----
+2025-09-26 23:41:49,348 INFO BEST TEST  ae_p:72.82 ae_r:57.86 ae_f:64.48

@@ -1,6 +1,7 @@
-data/
+absa/
+*.img
+*.jpg
 !GMP/src/data/
-log/
+# log/
 __pycache__/
-temp.py
 bart_models/

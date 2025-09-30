@@ -8,7 +8,7 @@ for %%D in (100) do (
             set "SLR=%%S"
             set "NUM_IMAGE_TOKENS=%%N"
             set "LOGDIR=/log/log_for_generated_prompt/15_%%D_sc"
-            set "DATAJSON=src/data/jsons/few_shot/twitter_2015/twitter15_%%D_info.json"
+            set "DATAJSON=src/data/jsons/few_shot_for_prompt/twitter_2015/twitter15_%%D_info.json"
             set "CUDA_VISIBLE_DEVICES=0"
             python twitter_sc_training_for_generated_prompt.py ^
                 --dataset twitter15 !DATAJSON! ^
