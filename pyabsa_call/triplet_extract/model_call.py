@@ -37,10 +37,10 @@ def extract_triplets(extractor):
         
         review = entry["review_merged"]
         sentence_split = [s for s in review.split(".")if len(s.strip()) > 5] 
-        result = []
+        result = {}
         for s in sentence_split:
             s = s.strip()
-            result.append({s: triplet_extractor.predict(s, print_result=False)["Triplets"]})   
+            result[s] = triplet_extractor.predict(s, print_result=False)["Triplets"]  
         
         entry["result"] = result
         batch_save.append(entry)
