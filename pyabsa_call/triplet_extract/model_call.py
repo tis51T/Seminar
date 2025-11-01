@@ -75,15 +75,21 @@ def re_extract_triplets(extractor, retry=3,
     for i, entry in tqdm(enumerate(data), total=len(data)):
         results = entry.get("result", None)
         if results:
-            for res in results:
+            for idx, res in enumerate(results):
+                new_res = {}
                 for key, value in res.items():
-                    if value == []:
-                        for r in range(retry):
-                            s = key.strip()
-                            new_res = triplet_extractor.predict(s, print_result=False)["Triplets"]
-                            if new_res:
-                                results[key] = new_res
-                                break
+                    if value == [] and len(key.split(" ")) >= 3:
+                        # # key = key.strip()
+                        # print("\nKey:", key)
+                        new_value = triplet_extractor.predict(key, print_result=False)["Triplets"]
+                        if new_value:
+                            new_res[key] = new_value
+                    else:
+                        new_res[key] = value
+                results[idx] = new_res
+        entry["result"] = results
+        
+       
 
     with open(
         data_path,
@@ -93,7 +99,7 @@ def re_extract_triplets(extractor, retry=3,
 
 def check_missing_triplets():
     # Load data
-    with open("../../data/hotel_review_10k_triplet_extracted_full.json", "r") as f:
+    with open("../../data/hotel_review_10k/hotel_review_10k_triplet_extracted_full.json", "r") as f:
         data = json.load(f)
 
     missing_count = 0
@@ -104,7 +110,7 @@ def check_missing_triplets():
             for res in results:
                 for key, value in res.items():
                     word_count = len(key.split(" "))
-                    if value == [] and word_count < 2:
+                    if (value == [] or not isinstance(value, list)) and word_count < 2:
                         missing_count += 1
                         missing_triplet_samples.append(entry)
                         
@@ -113,7 +119,7 @@ def check_missing_triplets():
     print(f"Total missing triplets: {missing_count}")
 
     with open(
-        f"../../data/hotel_review_10k_missing_triplet_samples.json",
+        f"../../data/hotel_review_10k/hotel_review_10k_missing_triplet_samples.json",
         "w",
         ) as f:
         json.dump(missing_triplet_samples, f, indent=4)
@@ -122,4 +128,4 @@ def check_missing_triplets():
 
 if __name__ == "__main__":
     # check_missing_triplets()
-    re_extract_triplets(triplet_extractor, retry=3, data_path="../../data/hotel_data/hotel_review_10k_missing_triplet_samples.json")
+    re_extract_triplets(triplet_extractor, retry=3, data_path="../../data/hotel_review_10k/hotel_review_10k_missing_triplet_samples.json")
