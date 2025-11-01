@@ -5,3 +5,7 @@ absa/
 # log/
 __pycache__/
 bart_models/
+temp.py
+bart-models/
+checkpoints/
+data/
