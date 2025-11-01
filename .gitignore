@@ -1,7 +1,8 @@
 absa/
-data/
+hotel_data/
 !GMP/src/data/
 log/
 __pycache__/
 temp.py
 bart-models/
+checkpoints/
