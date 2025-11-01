@@ -122,4 +122,4 @@ def check_missing_triplets():
 
 if __name__ == "__main__":
     # check_missing_triplets()
-    re_extract_triplets(triplet_extractor, retry=3, data_path="../../hotel_data/hotel_review_10k_missing_triplet_samples.json")
+    re_extract_triplets(triplet_extractor, retry=3, data_path="../../data/hotel_data/hotel_review_10k_missing_triplet_samples.json")
