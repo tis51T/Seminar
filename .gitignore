@@ -1,5 +1,5 @@
 absa/
-hotel_data/
+data/
 !GMP/src/data/
 log/
 __pycache__/
