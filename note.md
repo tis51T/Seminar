@@ -51,3 +51,15 @@
   - No image: Add a dummy image (all black)
 
 - Twitter Dataset has the location of aspect
+
+
+
+## Model
+|Model|Status|Reason (if not Failed)|
+|-|-|-|
+|GMP|Half Failed|Framework is able to run but give a low performance on Twitter (in paper, it say the method is high)
+|JML|Failed|Different format dataset, unable to find the way to turn current dataset into expected format
+|M2DF|Half Failed|Not a Framework - can be used as reference for finding new ways|
+|TomBERT| Will test
+|CORSA|Will test
+|AoM|Will test
